@@ -3,8 +3,7 @@
 ## Overview
 This project analyzes hotel booking demand data to identify factors affecting booking cancellations and customer behavior.
 
-## Tools Used
-- Python
+## Libararies Used
 - Pandas
 - NumPy
 - Matplotlib
