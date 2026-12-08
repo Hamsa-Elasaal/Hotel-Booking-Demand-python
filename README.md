@@ -1,3 +1,5 @@
+![Hotel Booking Demand Analysis](hotel-booking-demand-python.png)
+
 # Hotel Booking Demand Analysis
 
 End-to-end exploratory data analysis of about 119,000 hotel bookings from two hotels in Portugal (a Resort Hotel and a City Hotel, 2015 to 2017). The project answers 10 business questions for 5 stakeholders (General Manager, Revenue Manager, Marketing, Operations, Sales) and ends with 5 data-driven recommendations.
@@ -10,6 +12,7 @@ End-to-end exploratory data analysis of about 119,000 hotel bookings from two ho
 |---|---|
 | `Hotel_Booking_Demand__hamsahani.ipynb` | The full analysis notebook (setup, cleaning, 10 business questions, statistics, executive summary) |
 | `Hotel Booking Demand Report.pdf` | An 8-page written report with the approach, findings and recommendations |
+| `hotel-booking-demand-python.png` | The banner image at the top of this page |
 
 ## Business questions answered
 
